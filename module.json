@@ -1,26 +1,30 @@
-
 {
   "id": "vehicle-tokens",
-  "name": "vehicle-tokens",
   "title": "Vehicle Tokens",
   "description": "Make a token a vehicle",
-  "authors": [{"name":"Xaukael"}],
+  "authors": [
+    {
+      "name": "Xaukael"
+    }
+  ],
   "version": "1.3.2",
   "compatibility": {
-      "minimum": "10",
-      "verified": "12"
-    },
-  "scripts": ["vehicle-tokens.js"],
+    "minimum": "14.370",
+    "verified": "14.370",
+    "maximum": "14"
+  },
   "relationships": {
-      "requires": [
-					{
-              "id": "token-attacher",
-              "type": "module",
-              "manifest": "https://raw.githubusercontent.com/KayelGee/token-attacher/v4.5.11/module.json"
-          }
-      ]
+    "requires": [
+      {
+        "id": "token-attacher",
+        "type": "module"
+      }
+    ]
   },
   "url": "https://github.com/xaukael/vehicle-tokens/",
   "manifest": "https://github.com/xaukael/vehicle-tokens/raw/main/module.json",
-  "download": "https://github.com/xaukael/vehicle-tokens/raw/main/vehicle-tokens.zip"
+  "download": "https://github.com/xaukael/vehicle-tokens/raw/main/vehicle-tokens.zip",
+  "esmodules": [
+    "vehicle-tokens.js"
+  ]
 }
